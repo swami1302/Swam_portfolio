@@ -17,7 +17,7 @@ const arsenal = [
     id: "frontend",
     title: "Frontend Engineering",
     icon: <LayoutTemplate className="w-5 h-5 text-blue-500" />,
-    description: "React.js, Next.js, TypeScript, TailwindCSS, Zustand, TanStack Query"
+    description: "React.js, Next.js, TypeScript, TailwindCSS, Zustand, TanStack Query, Vitest, React Testing Library, Unit Testing"
   },
   {
     id: "backend",
