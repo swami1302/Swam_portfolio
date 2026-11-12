@@ -8,6 +8,7 @@ import {
   LayoutTemplate, 
   Server, 
   Wrench,
+  FlaskConical,
   ChevronRight,
   ChevronDown
 } from "lucide-react";
@@ -17,7 +18,7 @@ const arsenal = [
     id: "frontend",
     title: "Frontend Engineering",
     icon: <LayoutTemplate className="w-5 h-5 text-blue-500" />,
-    description: "React.js, Next.js, TypeScript, TailwindCSS, Zustand, TanStack Query, Vitest, React Testing Library, Unit Testing"
+    description: "React.js, Next.js, TypeScript, TailwindCSS, Zustand, TanStack Query"
   },
   {
     id: "backend",
@@ -42,6 +43,12 @@ const arsenal = [
     title: "DevOps & Tools",
     icon: <Wrench className="w-5 h-5 text-amber-500" />,
     description: "AWS, Docker, Git, Linux, Tmux, Vim, Cloudflare, Postman, CI/CD Pipelines"
+  },
+  {
+    id: "testing",
+    title: "Testing",
+    icon: <FlaskConical className="w-5 h-5 text-red-500" />,
+    description: "Vitest, React Testing Library, Unit Testing"
   },
 ];
 
